@@ -1,7 +1,7 @@
 # User-story
 
 * Azok az emberek számára akik több országban dolgoznak vagy élnek, fontos az országok pénznemei közötti váltási árfolyam. Azért hogy a felhasználók figyelni tudják a pénznemek közötti váltás arányát egy Android alapú applikációt szeretnének rendelni.
-* A legtöbb hasonló alkalmazás túl sok funkcionalitást tartalmaz, felhasználóink szeretnék elmenteni a legtöbbet figyelt pénznemek váltását, a könnyebben átlátható felhasználói élményhez. Semmi mást nem szeretnének látni, csak a kiválasztott pénznemek közötti  legfrissebb árfolyamot.
+
 
 ## Bevezetés
 Android felhasználókat célzunk egy natív android applikációval.
